@@ -1,0 +1,17 @@
+check;count;status
+rows_with_missing_required_values;0.0;PASS
+vertices_le_1;0.0;PASS
+negative_edges;0.0;PASS
+edges_exceed_simple_directed_capacity;0.0;PASS
+nonpositive_full_amount;0.0;PASS
+negative_reduced_value;0.0;PASS
+reduced_value_exceeds_full_amount;0.0;PASS
+negative_removed_edges;0.0;PASS
+removed_edges_exceed_initial_edges;0.0;PASS
+negative_cycle_count;0.0;PASS
+negative_execution_time;0.0;PASS
+reduction_percent_max_abs_error;4.999442637654283e-09;PASS
+removed_edges_percent_max_abs_error;4.999286318252416e-09;PASS
+density_source_max_abs_error_vs_2E_over_VVminus1;4.6;REVIEW
+exact_duplicate_metric_rows_excluding_ids;11.0;REVIEW
+invalid_logical_rows;0.0;PASS

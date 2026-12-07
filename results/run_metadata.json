@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "python_version": "3.11.9",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.1.1",
+  "scikit_learn_version": "1.9.1",
+  "pytorch_version": "2.15.0+cpu",
+  "n_samples": 4014,
+  "n_features": 9,
+  "features": [
+    "log_vertices",
+    "log_edges",
+    "density_directed_pct",
+    "m_parameter",
+    "log_full_amount",
+    "mean_edge_value",
+    "model_ER",
+    "model_BA",
+    "model_MBA"
+  ],
+  "targets": {
+    "CyclesFound": "log1p",
+    "RemovedEdges": "log1p",
+    "ReducedValue": "log1p",
+    "Reduction_Percent": "identity"
+  },
+  "split_strategies": [
+    "random_stratified",
+    "unseen_condition"
+  ],
+  "architectures": [
+    "RandomForest",
+    "CompactMLP",
+    "DeepMLP"
+  ],
+  "dataset_fingerprint_sha256": "9d0d48d0bfe167088f18d95f21a0bcb5c04a2929e0589de0767cf28fdc41f781",
+  "note": "No node/edge lists were supplied; this is an aggregate-feature MLP study, not a GNN study."
+}

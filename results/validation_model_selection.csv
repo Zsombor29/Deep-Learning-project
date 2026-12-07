@@ -1,0 +1,9 @@
+Split;Target;Selected_Architecture;Validation_MAE
+random_stratified;CyclesFound;RandomForest;67,25355321953793
+random_stratified;RemovedEdges;RandomForest;95,09570211044479
+random_stratified;ReducedValue;RandomForest;5200,538613395328
+random_stratified;Reduction_Percent;RandomForest;0,49110508585626284
+unseen_condition;CyclesFound;CompactMLP;506,66820570480365
+unseen_condition;RemovedEdges;CompactMLP;831,0549615267981
+unseen_condition;ReducedValue;RandomForest;68488,21363606652
+unseen_condition;Reduction_Percent;CompactMLP;1,1013483743650418
